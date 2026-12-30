@@ -1,0 +1,14 @@
+git push -u origin main
+
+pkg install git gh unzip
+termux-setup-storage
+cd ~
+unzip storage/downloads/MonitorHP.zip
+cd MonitorHP
+gh auth login
+git init -b main
+git config user.name "NamaLu"
+git config user.email "emailLu@contoh.com"
+git add .
+git commit -m "Monitor HP"
+gh repo create MonitorHP --private --source=. --push
